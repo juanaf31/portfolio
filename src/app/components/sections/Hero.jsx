@@ -6,12 +6,12 @@ import { TextGenerateEffect } from "../ui/TextGenerateEffect";
 
 function Hero() {
   return (
-    <main className="relative bg-black-100 flex justify-center items-center flex-col overflow-hidden mx-auto sm:px-10 px-5">
+    <main className="relative min-h-screen bg-black-100 flex justify-center items-center flex-col overflow-hidden mx-auto sm:px-10 px-5">
       <div className="max-w-7xl w-full">
         <div className="pb-20 pt-36">
           <div>
             <Spotlight
-              className="-top-40 -left-10 md:-left-32 md:-top-20 h-screen"
+              className="-top-40 -left-10 md:-left-32 md:-top-20 min-h-screen"
               fill="white"
             />
             <Spotlight

@@ -3,126 +3,142 @@ import React from "react";
 import { StickyScroll } from "../ui/StickyScrollReveal";
 import { PinContainer } from "../ui/3DPin";
 import Image from "next/image";
+import { TextGenerateEffect } from "../ui/TextGenerateEffect";
 
 function Projects() {
   const content = [
     {
       title: "Superpath",
       description:
-        "Work together to build a learning platform called Superpath. Have the responsibility to create rich text editor",
+        "Superpath is a learning platform designed specifically for companies. It allows companies to create, share, and assign learning pathways for their employees. The platform aims to empowers organisations to unleash their people potential.",
       content: (
-        <div className="w-full flex items-center justify-center ">
+        <div className="w-full flex items-center">
           <PinContainer title="Superpath" href="https://www.superpath.io/">
             <div className="flex basis-full flex-col p-4 tracking-tight text-slate-100/50 sm:basis-1/2 w-[20rem] h-[20rem] ">
               <h3 className="max-w-xs !pb-2 !m-0 font-bold  text-base text-slate-100">
-                Aceternity UI
+                Superpath
               </h3>
-              <div className="text-base !m-0 !p-0 font-normal">
-                <span className="text-slate-500 ">
-                  This is Collaborative Editing Description
-                </span>
-              </div>
               <div className="flex flex-1 w-full rounded-lg mt-4 bg-superpath bg-white bg-no-repeat bg-center bg-contain"></div>
+              <div className="flex mt-4 gap-2">
+                {["js", "nuxtjs", "elementui"].map((i) => (
+                  <div
+                    key={i}
+                    className="h-6 w-6 border border-white/[0.2] rounded-full bg-black-100 p-1 flex justify-center items-center"
+                  >
+                    <img src={`/icons/${i}.svg`} alt="i" />
+                  </div>
+                ))}
+              </div>
             </div>
           </PinContainer>
         </div>
       ),
     },
     {
-      title: "Collaborative Testing",
+      title: "Pepy",
       description:
-        "Work together in real time with your team, clients, and stakeholders. Collaborate on documents, share ideas, and make decisions quickly. With our platform, you can streamline your workflow and increase productivity.",
+        "Task management application designed to help individuals and teams organize their work efficiently. The app features a clean and intuitive interface that allows users to create, prioritize, and track tasks. With real-time collaboration and notifications, Pepy ensures everyone stays on the same page.",
       content: (
-        <div className="w-full flex items-center justify-center ">
-          <PinContainer
-            title="Collaborative Testing"
-            href="https://twitter.com/mannupaaji"
-          >
+        <div className="w-full flex items-center">
+          <PinContainer title="Pepy" href="https://softwareseni.pepy.app/">
             <div className="flex basis-full flex-col p-4 tracking-tight text-slate-100/50 sm:basis-1/2 w-[20rem] h-[20rem] ">
               <h3 className="max-w-xs !pb-2 !m-0 font-bold  text-base text-slate-100">
-                Collaborative Testing
+                Pepy
               </h3>
-              <div className="text-base !m-0 !p-0 font-normal">
-                <span className="text-slate-500 ">
-                  This is Collaborative Testing Description
-                </span>
+              <div className="flex flex-1 w-full rounded-lg mt-4 bg-pepy bg-white bg-no-repeat bg-center bg-contain"></div>
+              <div className="flex mt-4 gap-2">
+                {["js", "reactjs", "reactquery", "materialui"].map((i) => (
+                  <div
+                    key={i}
+                    className="h-6 w-6 border border-white/[0.2] rounded-full bg-black-100 p-1 flex justify-center items-center"
+                  >
+                    <img src={`/icons/${i}.svg`} alt="i" />
+                  </div>
+                ))}
               </div>
-              <div className="flex flex-1 w-full rounded-lg mt-4 bg-gradient-to-br from-violet-500 via-purple-500 to-blue-500" />
             </div>
           </PinContainer>
         </div>
       ),
     },
     {
-      title: "Real time changes",
+      title: "Siswamedia",
       description:
-        "See changes as they happen. With our platform, you can track every modification in real time. No more confusion about the latest version of your project. Say goodbye to the chaos of version control and embrace the simplicity of real-time updates.",
+        "Siswamedia is a comprehensive learning management system designed to help schools efficiently manage student tasks, exams, and payments. The platform provides a centralized hub for teachers, students, and administrators to streamline educational workflows and improve communication.",
       content: (
-        <div className="w-full flex items-center justify-center ">
-          <PinContainer
-            title="Real time changes"
-            href="https://twitter.com/mannupaaji"
-          >
+        <div className="w-full flex items-center">
+          <PinContainer title="Siswamedia" href="https://www.siswamedia.com/">
             <div className="flex basis-full flex-col p-4 tracking-tight text-slate-100/50 sm:basis-1/2 w-[20rem] h-[20rem] ">
               <h3 className="max-w-xs !pb-2 !m-0 font-bold  text-base text-slate-100">
-                Real time changes
+                Siswamedia
               </h3>
-              <div className="text-base !m-0 !p-0 font-normal">
-                <span className="text-slate-500 ">
-                  This is Real time changes Description
-                </span>
+              <div className="flex flex-1 w-full rounded-lg mt-4 bg-siswamedia bg-white bg-no-repeat bg-center bg-contain"></div>
+              <div className="flex mt-4 gap-2">
+                {["js", "reactjs", "redux", "antd"].map((i) => (
+                  <div
+                    key={i}
+                    className="h-6 w-6 border border-white/[0.2] rounded-full bg-black-100 p-1 flex justify-center items-center"
+                  >
+                    <img src={`/icons/${i}.svg`} alt="i" />
+                  </div>
+                ))}
               </div>
-              <div className="flex flex-1 w-full rounded-lg mt-4 bg-gradient-to-br from-violet-500 via-purple-500 to-blue-500" />
             </div>
           </PinContainer>
         </div>
       ),
     },
     {
-      title: "Version control",
+      title: "Beyondrun",
       description:
-        "Experience real-time updates and never stress about version control again. Our platform ensures that you're always working on the most recent version of your project, eliminating the need for constant manual updates. Stay in the loop, keep your team aligned, and maintain the flow of your work without any interruptions.",
+        "A comprehensive running app designed to help runners of all levels track their runs, set goals, and analyze their performance. The app provides detailed statistics, route mapping, and social features to keep runners motivated and connected.",
       content: (
-        <div className="w-full flex items-center justify-center ">
-          <PinContainer
-            title="Version control"
-            href="https://twitter.com/mannupaaji"
-          >
+        <div className="w-full flex items-center">
+          <PinContainer title="Beyondrun" href="https://www.beyondrun.com/">
             <div className="flex basis-full flex-col p-4 tracking-tight text-slate-100/50 sm:basis-1/2 w-[20rem] h-[20rem] ">
               <h3 className="max-w-xs !pb-2 !m-0 font-bold  text-base text-slate-100">
-                Version control
+                Beyondrun
               </h3>
-              <div className="text-base !m-0 !p-0 font-normal">
-                <span className="text-slate-500 ">
-                  This is Version control Description
-                </span>
+              <div className="flex flex-1 w-full rounded-lg mt-4 bg-beyondrun bg-white bg-no-repeat bg-center bg-contain"></div>
+              <div className="flex mt-4 gap-2">
+                {["typescript", "nextjs", "reactquery", "antd"].map((i) => (
+                  <div
+                    key={i}
+                    className="h-6 w-6 border border-white/[0.2] rounded-full bg-black-100 p-1 flex justify-center items-center"
+                  >
+                    <img src={`/icons/${i}.svg`} alt="i" />
+                  </div>
+                ))}
               </div>
-              <div className="flex flex-1 w-full rounded-lg mt-4 bg-gradient-to-br from-violet-500 via-purple-500 to-blue-500" />
             </div>
           </PinContainer>
         </div>
       ),
     },
     {
-      title: "Running out of content",
+      title: "Vitaport",
       description:
-        "Experience real-time updates and never stress about version control again. Our platform ensures that you're always working on the most recent version of your project, eliminating the need for constant manual updates. Stay in the loop, keep your team aligned, and maintain the flow of your work without any interruptions.",
+        "Siswamedia is a comprehensive learning management system designed to help schools efficiently manage student tasks, exams, and payments. The platform provides a centralized hub for teachers, students, and administrators to streamline educational workflows and improve communication.",
       content: (
-        <div className="w-full flex items-center justify-center ">
-          <PinContainer
-            title="Running out of content"
-            href="https://twitter.com/mannupaaji"
-          >
+        <div className="w-full flex items-center">
+          <PinContainer title="Vitaport" href="https://app.vitaport.au/">
             <div className="flex basis-full flex-col p-4 tracking-tight text-slate-100/50 sm:basis-1/2 w-[20rem] h-[20rem] ">
               <h3 className="max-w-xs !pb-2 !m-0 font-bold  text-base text-slate-100">
-                Running out of content
+                Vitaport
               </h3>
-              <div className="text-base !m-0 !p-0 font-normal">
-                <span className="text-slate-500 ">
-                  Customizable Tailwind CSS and Framer Motion Components.
-                </span>
+              <div className="flex flex-1 w-full rounded-lg mt-4 bg-vitaport bg-white bg-no-repeat bg-center bg-contain"></div>
+              <div className="flex mt-4 gap-2">
+                {["typescript", "vitejs", "reactquery", "tailwindcss"].map(
+                  (i) => (
+                    <div
+                      key={i}
+                      className="h-6 w-6 border border-white/[0.2] rounded-full bg-black-100 p-1 flex justify-center items-center"
+                    >
+                      <img src={`/icons/${i}.svg`} alt="i" />
+                    </div>
+                  )
+                )}
               </div>
-              <div className="flex flex-1 w-full rounded-lg mt-4 bg-gradient-to-br from-violet-500 via-purple-500 to-blue-500" />
             </div>
           </PinContainer>
         </div>
@@ -130,7 +146,14 @@ function Projects() {
     },
   ];
   return (
-    <div>
+    <div className="min-h-screen px-4">
+      <div className="mb-12">
+        <TextGenerateEffect
+          words="A small selection of recent projects"
+          className="text-center text-[40px] md:text-4xl lg:text-5xl"
+          effectStartIdx={3}
+        />
+      </div>
       <StickyScroll
         content={content}
         contentClassName="!bg-transparent w-unset"

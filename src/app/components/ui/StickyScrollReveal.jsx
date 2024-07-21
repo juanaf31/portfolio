@@ -30,11 +30,6 @@ export const StickyScroll = ({ content, contentClassName }) => {
     setActiveCard(closestBreakpointIndex);
   });
 
-  const backgroundColors = [
-    "var(--black-100)",
-    "var(--slate-900)",
-    // "var(--neutral-900)",
-  ];
   const linearGradients = [
     "linear-gradient(to bottom right, var(--cyan-500), var(--emerald-500))",
     "linear-gradient(to bottom right, var(--pink-500), var(--indigo-500))",
@@ -51,19 +46,24 @@ export const StickyScroll = ({ content, contentClassName }) => {
 
   return (
     <motion.div
-      className="h-screen flex justify-center items-center"
-      animate={{
-        backgroundColor: backgroundColors[activeCard % backgroundColors.length],
-      }}
+      className="flex justify-center items-center"
+      animate={
+        {
+          // backgroundColor: backgroundColors[activeCard % backgroundColors.length],
+        }
+      }
     >
       <motion.div
-        className="h-[60vh] overflow-y-auto flex justify-center relative space-x-10 rounded-md p-10 no-scrollbar"
+        className="h-[60vh] w-full overflow-y-auto flex justify-center relative space-x-10 rounded-md p-10 no-scrollbar"
         ref={ref}
       >
-        <div className="div relative flex items-start px-4">
+        <div className="div relative flex-1 items-start px-4 flex justify-center lg:justify-end">
           <div className="max-w-2xl">
             {content.map((item, index) => (
-              <div key={item.title + index} className="my-20">
+              <div
+                key={item.title + index}
+                className="my-20 text-center lg:text-left"
+              >
                 <motion.h2
                   initial={{
                     opacity: 0,
@@ -82,10 +82,11 @@ export const StickyScroll = ({ content, contentClassName }) => {
                   animate={{
                     opacity: activeCard === index ? 1 : 0.3,
                   }}
-                  className="text-kg text-slate-300 max-w-sm mt-10"
+                  className="text-lg text-slate-300 max-w-sm mt-10 px-5 md:px-0"
                 >
                   {item.description}
                 </motion.p>
+                <div className="lg:hidden mt-10">{item.content ?? null}</div>
               </div>
             ))}
             {/* <div className="h-40" /> */}
@@ -94,7 +95,7 @@ export const StickyScroll = ({ content, contentClassName }) => {
         <div
           style={{ backgroundColor: backgroundGradient }}
           className={cn(
-            "hidden lg:block h-[calc(60vh-5rem)] w-80 rounded-md bg-white sticky top-0 overflow-hidden",
+            "hidden lg:block h-[calc(60vh-5rem)] flex-1 w-80 rounded-md bg-white sticky top-0 overflow-hidden",
             content[activeCard].contentClassName,
             contentClassName
           )}

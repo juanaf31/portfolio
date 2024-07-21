@@ -3,7 +3,11 @@ import { useEffect } from "react";
 import { motion, stagger, useAnimate } from "framer-motion";
 import { cn } from "@/app/lib/utils";
 
-export const TextGenerateEffect = ({ words, className }) => {
+export const TextGenerateEffect = ({
+  words,
+  className,
+  effectStartIdx = 2,
+}) => {
   const [scope, animate] = useAnimate();
   let wordsArray = words.split(" ");
   useEffect(() => {
@@ -28,7 +32,9 @@ export const TextGenerateEffect = ({ words, className }) => {
               key={word + idx}
               // change here if idx is greater than 3, change the text color to #CBACF9
               className={` ${
-                idx > 2 ? "text-purple" : "dark:text-white text-black"
+                idx > effectStartIdx
+                  ? "text-purple"
+                  : "dark:text-white text-black"
               } opacity-0`}
             >
               {word}{" "}

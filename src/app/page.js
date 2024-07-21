@@ -2,6 +2,7 @@
 import Hero from "./components/sections/Hero";
 import HeroAurora from "./components/sections/HeroAurora";
 import Projects from "./components/sections/Projects";
+import { TechStack } from "./components/sections/TechStack";
 import { FloatingNav } from "./components/ui/FloatingNav";
 
 export default function Home() {
@@ -14,9 +15,14 @@ export default function Home() {
   return (
     <div className="dark">
       <FloatingNav navItems={navItems} />
-      <Hero />
-      <div className="h-screen">Tes</div>
+      <div className="min-h-screen">
+        <Hero />
+      </div>
+      <div className="min-h-screen mb-40">
+        <TechStack />
+      </div>
       <Projects />
+      <div className="min-h-screen">Tes</div>
       <HeroAurora />
     </div>
   );

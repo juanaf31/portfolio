@@ -4,10 +4,11 @@ import { AuroraBackground } from "../ui/Aurora";
 import { motion } from "framer-motion";
 import { TextGenerateEffect } from "../ui/TextGenerateEffect";
 import MagicButton from "../ui/MagicButton";
+import { FormEmail } from "./FormEmail";
 
 function HeroAurora() {
   return (
-    <AuroraBackground>
+    <AuroraBackground className="pb-40">
       <motion.div
         initial={{ opacity: 0.0, y: 40 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -18,26 +19,8 @@ function HeroAurora() {
         }}
         className="relative flex flex-col gap-4 items-center justify-center px-4"
       >
-        <div className="flex justify-center relative my-20 z-10">
-          <div className="max-w-[89vw] md:max-w-2xl lg:max-w-[60vw] flex flex-col items-center justify-center">
-            <p className="uppercase tracking-widest text-xs text-center text-blue-100 max-w-80">
-              Welcome to my site
-            </p>
-
-            <TextGenerateEffect
-              words="Innovation is My Passion"
-              className="text-center text-[40px] md:text-5xl lg:text-6xl"
-            />
-
-            <p className="text-center dark:text-white md:tracking-wider mb-4 text-sm md:text-lg lg:text-2xl">
-              Hi! I&apos;m Juan, a Creative Front End Developer based in
-              Indonesia.
-            </p>
-
-            <a href="#about">
-              <MagicButton title="Show my work" position="right" />
-            </a>
-          </div>
+        <div className="flex justify-center relative z-10">
+          <FormEmail />
         </div>
       </motion.div>
     </AuroraBackground>
