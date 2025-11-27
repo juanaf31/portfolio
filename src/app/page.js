@@ -1,8 +1,9 @@
 "use client";
 import Hero from "./components/sections/Hero";
-import HeroAurora from "./components/sections/HeroAurora";
 import Projects from "./components/sections/Projects";
 import { TechStack } from "./components/sections/TechStack";
+import Testimonials from "./components/sections/Testimonials";
+import Contact from "./components/sections/Contact";
 import { FloatingNav } from "./components/ui/FloatingNav";
 
 export default function Home() {
@@ -15,15 +16,17 @@ export default function Home() {
   return (
     <div className="dark">
       <FloatingNav navItems={navItems} />
-      <div className="min-h-screen">
+      <div className="min-h-screen" id="about">
         <Hero />
       </div>
       <div className="min-h-screen mb-40">
         <TechStack />
       </div>
-      <Projects />
-      <div className="min-h-screen">Tes</div>
-      <HeroAurora />
+      <div id="projects">
+        <Projects />
+      </div>
+      <Testimonials />
+      <Contact />
     </div>
   );
 }

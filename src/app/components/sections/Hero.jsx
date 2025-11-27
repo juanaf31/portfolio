@@ -50,7 +50,7 @@ function Hero() {
                 Indonesia.
               </p>
 
-              <a href="#about">
+              <a href="#projects">
                 <MagicButton title="Show my work" position="right" />
               </a>
             </div>

@@ -33,6 +33,22 @@ export const FloatingNav = ({ navItems, className }) => {
     }
   });
 
+  const handleClick = (e, link) => {
+    e.preventDefault();
+    const targetId = link.replace("#", "");
+    const element = document.getElementById(targetId);
+
+    if (element) {
+      element.scrollIntoView({
+        behavior: "smooth",
+        block: "start",
+      });
+
+      // Update URL without page reload
+      window.history.pushState(null, "", link);
+    }
+  };
+
   return (
     <AnimatePresence mode="wait">
       <motion.div
@@ -62,18 +78,19 @@ export const FloatingNav = ({ navItems, className }) => {
         }}
       >
         {navItems.map((navItem, idx) => (
-          <Link
+          <a
             key={`link=${idx}`}
             href={navItem.link}
+            onClick={(e) => handleClick(e, navItem.link)}
             className={cn(
-              "relative dark:text-neutral-50 items-center  flex space-x-1 text-neutral-600 dark:hover:text-neutral-300 hover:text-neutral-500"
+              "relative dark:text-neutral-50 items-center flex space-x-1 text-neutral-600 dark:hover:text-neutral-300 hover:text-neutral-500 transition-colors duration-200"
             )}
           >
             <span className="block sm:hidden">{navItem.icon}</span>
             {/* add !cursor-pointer */}
             {/* remove hidden sm:block for the mobile responsive */}
-            <span className=" text-sm !cursor-pointer">{navItem.name}</span>
-          </Link>
+            <span className="text-sm !cursor-pointer">{navItem.name}</span>
+          </a>
         ))}
         {/* remove this login btn */}
         {/* <button className="border text-sm font-medium relative border-neutral-200 dark:border-white/[0.2] text-black dark:text-white px-4 py-2 rounded-full">
