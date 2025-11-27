@@ -59,7 +59,7 @@ function Testimonials() {
 
             {/* Decorative quote mark */}
             <div className="absolute -top-2 -right-2 text-8xl font-serif text-slate-800/30 group-hover:text-slate-700/40 transition-colors duration-500">
-              "
+              &quot;
             </div>
 
             {/* Content */}
@@ -79,7 +79,7 @@ function Testimonials() {
               </div>
 
               <div className="relative">
-                <div className="absolute -left-2 top-0 text-3xl font-serif text-slate-600/50">"</div>
+                <div className="absolute -left-2 top-0 text-3xl font-serif text-slate-600/50">&quot;</div>
                 <p className="text-slate-300 leading-relaxed pl-6 group-hover:text-slate-200 transition-colors">
                   {testimonial.quote}
                 </p>

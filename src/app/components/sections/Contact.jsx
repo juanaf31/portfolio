@@ -14,7 +14,7 @@ function Contact() {
         />
       </div>
       <p className="text-center text-slate-400 max-w-2xl mb-12">
-        I'm always interested in hearing about new projects and opportunities.
+        I&apos;m always interested in hearing about new projects and opportunities.
         Whether you have a question or just want to say hi, feel free to reach out!
       </p>
       <FormEmail />
